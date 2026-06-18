@@ -1,7 +1,6 @@
 ---
 name: improve-codebase-architecture
-description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
-disable-model-invocation: true
+description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. Use when the user says the code is getting complex, hard to navigate, "this is a ball of mud", "let's clean up the architecture", "the codebase feels messy", or wants a periodic architecture health check.
 ---
 
 # Improve Codebase Architecture

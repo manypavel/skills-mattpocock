@@ -1,7 +1,6 @@
 ---
 name: teach
-description: Teach the user a new skill or concept, within this workspace.
-disable-model-invocation: true
+description: Teach the user a new skill or concept over multiple sessions, using the workspace as a stateful learning notebook. Use when the user says "teach me X", "I want to learn Y", "explain Z systematically", "help me understand X deeply", "I want to get better at Y", or wants structured, progressive learning on any topic — technical or otherwise.
 argument-hint: "What would you like to learn about?"
 ---
 
